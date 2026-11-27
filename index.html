@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deskio: iPhone Desktop — Support</title>
+<meta name="description" content="Deskio turns your iPhone into a small computer on an external monitor. Support, requirements and FAQ.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="./"><span class="logo" aria-hidden="true"></span>Deskio</a>
+    <nav><a href="#faq">FAQ</a><a href="#support">Support</a><a href="privacy.html">Privacy</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Your iPhone, <span>on a big monitor</span></h1>
+    <p class="lead">Connect your iPhone to a monitor or TV and Deskio shows a desktop with windows and built-in apps. The phone becomes the touchpad and keyboard.</p>
+  </section>
+
+  <h2>What it is</h2>
+  <p>Deskio is an iPhone app that draws a desktop on an external display: a top bar, a dock, an app launcher and windows you can move, resize, snap and arrange. Everything runs inside Deskio.</p>
+  <div class="grid">
+    <div class="card"><strong>Browser</strong><br>Tabs and desktop versions of websites, built on Apple's WebKit.</div>
+    <div class="card"><strong>Terminal</strong><br>SSH client for your own servers, with password or key login.</div>
+    <div class="card"><strong>Documents</strong><br>PDF viewer with zoom and pages.</div>
+    <div class="card"><strong>Video</strong><br>Play videos from Photos or Files; sound goes over HDMI.</div>
+    <div class="card"><strong>Notes</strong><br>Notes and checklists saved on the phone.</div>
+    <div class="card"><strong>Calculator &amp; Settings</strong><br>Wallpaper, cursor and interface size.</div>
+  </div>
+
+  <h2>Requirements</h2>
+  <ul>
+    <li>An iPhone that can output video to an external display (iPhone 15 or later over USB-C), iOS 17 or later.</li>
+    <li>A monitor or TV, and a USB-C cable that supports DisplayPort, or a USB-C to HDMI adapter.</li>
+    <li>Recommended: an adapter with USB-C power pass-through, so the phone charges while you work.</li>
+    <li>Optional: a Bluetooth or USB keyboard connected to the iPhone.</li>
+  </ul>
+  <p class="muted">No monitor at hand? Tap <em>„Isprobaj bez monitora”</em> (Try without a monitor) on the first screen to see the desktop scaled down on the phone. The interface is in Bosnian.</p>
+
+  <h2 id="faq">FAQ</h2>
+  <details>
+    <summary>Nothing appears on the monitor.</summary>
+    <p>Check that the cable or adapter carries video (a plain charging cable does not), select the right input on the monitor, and unplug and reconnect. Deskio's phone screen changes from „Spojite monitor” to the touchpad as soon as iOS reports the display.</p>
+  </details>
+  <details>
+    <summary>Can I open my other iPhone apps on the monitor?</summary>
+    <p>No. iOS does not allow one app to show other apps inside it, so Deskio shows only its own built-in apps.</p>
+  </details>
+  <details>
+    <summary>How do I use the touchpad?</summary>
+    <p>One finger moves the cursor and a tap clicks. Two fingers scroll; a two-finger tap is a right click. A three-finger swipe switches windows. Double-tap and hold (or hold „Lijevi klik”) to drag.</p>
+  </details>
+  <details>
+    <summary>How do I type?</summary>
+    <p>Switch the phone to the Keyboard tab („Tastatura”). Text goes into the field that is active on the monitor. A hardware keyboard connected to the phone works too, including arrows, Esc, Tab, ⌘C and ⌘V.</p>
+  </details>
+  <details>
+    <summary>How do I add PDFs and videos?</summary>
+    <p>Import them from the Documents or Video app on the phone, or copy them into Deskio's folder with the Files app or Finder on a Mac.</p>
+  </details>
+  <details>
+    <summary>Which SSH keys does the Terminal support?</summary>
+    <p>Ed25519 and RSA private keys in OpenSSH format. You can paste a key, import it from Files, or generate a new Ed25519 key in the app (the public key is copied to the clipboard so you can add it to <code>authorized_keys</code>).</p>
+  </details>
+  <details>
+    <summary>Where are my SSH passwords and keys stored?</summary>
+    <p>In the iPhone's Keychain, only on this device. Passwords and key passphrases are saved only if „Zapamti lozinku u Keychainu” is on. See the <a href="privacy.html">privacy policy</a>.</p>
+  </details>
+  <details>
+    <summary>The Terminal says the server key has changed.</summary>
+    <p>Deskio remembers each server's key on the first connection. If it changes, verify with the server's administrator before tapping „Vjerujem novom ključu servera”.</p>
+  </details>
+  <details>
+    <summary>Does Deskio collect any data?</summary>
+    <p>No. There is no account, analytics, ads or tracking. Details are in the <a href="privacy.html">privacy policy</a>.</p>
+  </details>
+
+  <h2 id="support">Support</h2>
+  <p>Found a bug or have a question? Open an issue and describe your iPhone model, iOS version, and the cable or adapter you use.</p>
+  <p><a class="button" href="https://github.com/vahidzekic/deskio-site/issues">Open a support request</a></p>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Vahid Zekić · <a href="privacy.html">Privacy Policy / Politika privatnosti</a></div>
+</footer>
+</body>
+</html>
